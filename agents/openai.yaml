@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Comment Users"
+  short_description: "Fetch username-deduped Instagram comment users."
+  default_prompt: "Fetch deduped Instagram comment users from a reel or post URL."
